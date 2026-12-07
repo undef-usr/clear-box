@@ -15,6 +15,13 @@ android {
         versionName = "0.1-alpha"
     }
 
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("../src/main/AndroidManifest.xml")
+            java.srcDirs("../src/main/java")
+        }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
